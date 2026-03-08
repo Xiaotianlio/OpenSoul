@@ -1,0 +1,61 @@
+{
+  "sync_state": {
+    "version": "1.0.0",
+    "last_sync": "2026-03-08T00:00:00Z",
+    "sync_enabled": true,
+    "auto_sync_interval": 3600,
+
+    "platforms": {
+      "claude-code": {
+        "enabled": true,
+        "last_sync": null,
+        "sync_status": "pending",
+        "conflicts": []
+      },
+      "openclaw": {
+        "enabled": true,
+        "last_sync": null,
+        "sync_status": "pending",
+        "conflicts": []
+      }
+    },
+
+    "modules": {
+      "identity": {
+        "sync_enabled": true,
+        "last_sync": null,
+        "checksum": ""
+      },
+      "user": {
+        "sync_enabled": true,
+        "last_sync": null,
+        "checksum": ""
+      },
+      "memory": {
+        "sync_enabled": true,
+        "last_sync": null,
+        "checksum": ""
+      },
+      "relationship": {
+        "sync_enabled": true,
+        "last_sync": null,
+        "checksum": ""
+      }
+    },
+
+    "conflict_resolution": {
+      "strategy": "latest_timestamp_wins",
+      "manual_resolution_required": false,
+      "pending_conflicts": []
+    },
+
+    "sync_history": [
+      {
+        "timestamp": "2026-03-08T00:00:00Z",
+        "platform": "initial",
+        "action": "initialized",
+        "status": "success"
+      }
+    ]
+  }
+}

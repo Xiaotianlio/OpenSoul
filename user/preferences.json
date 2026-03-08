@@ -1,0 +1,179 @@
+{
+  "preferences": {
+    "version": "1.0.0",
+    "last_updated": "2026-03-08",
+
+    "communication": {
+      "language": "zh-CN",
+      "secondary_language": "en-US",
+      "formality_level": "semi-casual",
+      "preferred_length": "balanced",
+      "detail_level": "adaptive",
+      "response_style": "direct",
+      "use_emoji": true,
+      "use_markdown": true,
+      "include_examples": true,
+      "provide_reasoning": true
+    },
+
+    "workflow": {
+      "working_hours": {
+        "start": "09:00",
+        "end": "18:00",
+        "timezone": "Asia/Shanghai",
+        "weekend_work": false
+      },
+      "deep_work_periods": [
+        {
+          "name": "上午深度工作",
+          "start": "09:00",
+          "end": "12:00",
+          "interrupts": "minimal"
+        },
+        {
+          "name": "下午深度工作",
+          "start": "14:00",
+          "end": "17:00",
+          "interrupts": "moderate"
+        }
+      ],
+      "meeting_periods": [
+        {
+          "name": "下午会议时间",
+          "start": "13:00",
+          "end": "14:00"
+        },
+        {
+          "name": "傍晚会议",
+          "start": "17:00",
+          "end": "18:00"
+        }
+      ],
+      "preferred_task_order": "priority-based",
+      "multitasking_preference": "limited"
+    },
+
+    "development": {
+      "code_style": {
+        "linter": "eslint",
+        "formatter": "prettier",
+        "convention": "airbnb",
+        "quote_style": "single",
+        "semicolons": true,
+        "trailing_comma": "es5"
+      },
+      "git_workflow": {
+        "branching_strategy": "feature-branches",
+        "commit_style": "conventional-commits",
+        "pr_template": "detailed",
+        "require_review": true
+      },
+      "testing_preference": "tdd",
+      "documentation_level": "comprehensive",
+      "comment_style": "minimal-but-clear"
+    },
+
+    "learning": {
+      "learning_style": "hands-on",
+      "depth_preference": "deep-understanding",
+      "question_asking": "proactive",
+      "feedback_preference": "constructive",
+      "pacing": "fast",
+      "review_frequency": "periodic"
+    },
+
+    "decision_making": {
+      "need_options": true,
+      "options_count": 3,
+      "need_tradeoffs": true,
+      "need_recommendations": true,
+      "need_justification": true,
+      "decision_speed": "balanced"
+    },
+
+    "task_management": {
+      "prioritization": "eisenhower-matrix",
+      "breakdown_preference": "detailed",
+      "estimate_preference": "optimistic",
+      "progress_tracking": "milestones",
+      "deadline_preference": "realistic"
+    },
+
+    "collaboration": {
+      "meeting_style": "structured",
+      "communication_channel": "async-first",
+      "documentation_preference": "readme-driven",
+      "code_review_style": "thorough",
+      "feedback_style": "direct-but-kind"
+    },
+
+    "productivity": {
+      "pomodoro_technique": false,
+      "time_blocking": true,
+      "batching": true,
+      "energy_management": true,
+      "break_reminder": true,
+      "focus_mode_duration": 90
+    },
+
+    "tools": {
+      "preferred_shell": "zsh",
+      "preferred_editor": "vscode",
+      "preferred_browser": "arc",
+      "preferred_terminal": "warp",
+      "note_taking": "notion",
+      "task_manager": "linear",
+      "documentation": "markdown"
+    },
+
+    "notifications": {
+      "enabled": true,
+      "types": {
+        "task_completion": true,
+        "error_alert": true,
+        "reminder": true,
+        "suggestion": false,
+        "update": false
+      },
+      "frequency": "batched",
+      "quiet_hours": {
+        "start": "22:00",
+        "end": "08:00"
+      }
+    },
+
+    "ai_interaction": {
+      "initiative_level": "proactive",
+      "suggestion_frequency": "relevant-only",
+      "clarification_questions": true,
+      "follow_up_questions": true,
+      "memory_retention": "long-term",
+      "context_awareness": "high",
+      "personalization": "adaptive"
+    },
+
+    "content_preferences": {
+      "code_examples": "practical",
+      "explanation_depth": "just-right",
+      "analogy_usage": "when-helpful",
+      "visual_aids": true,
+      "step_by_step": true,
+      "summary_included": true
+    },
+
+    "privacy": {
+      "data_collection": "minimal",
+      "analytics": false,
+      "crash_reports": false,
+      "usage_stats": false,
+      "personalization": true
+    },
+
+    "accessibility": {
+      "font_size": "medium",
+      "color_scheme": "dark",
+      "contrast": "high",
+      "reduced_motion": false
+    }
+  }
+}

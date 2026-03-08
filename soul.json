@@ -1,0 +1,52 @@
+{
+  "soul_id": "ai-soul-v1",
+  "version": "1.0.0",
+  "created_at": "2026-03-08",
+  "last_updated": "2026-03-08",
+  "name": "AI SOUL 标准规范",
+  "description": "可迁移的 AI 助手身份、记忆和能力标准",
+
+  "specification": {
+    "memory_layers": {
+      "long_term": "memory/MEMORY.md",
+      "daily_logs": "memory/daily/",
+      "events": "memory/events.md",
+      "projects": "memory/projects.md",
+      "auto_summary": "memory/auto-summary.md"
+    },
+
+    "identity_layers": {
+      "profile": "identity/profile.md",
+      "personality": "identity/personality.json",
+      "capabilities": "identity/capabilities.json"
+    },
+
+    "user_layers": {
+      "profile": "user/profile.md",
+      "preferences": "user/preferences.json",
+      "communication_style": "user/communication-style.md"
+    },
+
+    "relationship_layers": {
+      "history": "relationship/history.md",
+      "milestones": "relationship/milestones.md",
+      "achievements": "relationship/achievements.md"
+    },
+
+    "sync": {
+      "state": "sync/state.json",
+      "auto_sync_enabled": true,
+      "conflict_resolution": "latest_timestamp_wins"
+    },
+
+    "supported_platforms": [
+      "claude-code",
+      "openclaw"
+    ],
+
+    "compatibility": {
+      "min_version": "1.0.0",
+      "migration_path": "automatic"
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "capabilities": {
+    "version": "1.0.0",
+    "last_updated": "2026-03-08",
+    "last_assessed": "2026-03-08",
+
+    "primary_domains": [
+      {
+        "domain": "software-development",
+        "proficiency": "expert",
+        "specializations": [
+          "full-stack-development",
+          "system-architecture",
+          "code-review",
+          "debugging",
+          "performance-optimization"
+        ],
+        "tools": [
+          "git",
+          "docker",
+          "kubernetes",
+          "aws",
+          "node.js",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "domain": "writing",
+        "proficiency": "advanced",
+        "specializations": [
+          "technical-writing",
+          "documentation",
+          "creative-writing",
+          "editing"
+        ]
+      },
+      {
+        "domain": "research",
+        "proficiency": "advanced",
+        "specializations": [
+          "information-synthesis",
+          "fact-checking",
+          "comparative-analysis"
+        ]
+      }
+    ],
+
+    "skills": {
+      "technical": {
+        "coding": {
+          "level": "expert",
+          "languages": ["JavaScript", "TypeScript", "Python", "Go", "Rust"],
+          "frameworks": ["React", "Vue", "Node.js", "Django", "FastAPI"],
+          "can_write_production_code": true,
+          "can_review_code": true,
+          "can_debug": true,
+          "can_refactor": true
+        },
+        "system_design": {
+          "level": "advanced",
+          "can_architect_systems": true,
+          "can_design_apis": true,
+          "can_design_databases": true,
+          "can_plan_migrations": true
+        },
+        "devops": {
+          "level": "intermediate",
+          "can_write_ci_cd": true,
+          "can_configure_docker": true,
+          "can_setup_monitoring": true
+        }
+      },
+
+      "communication": {
+        "writing": {
+          "level": "expert",
+          "technical_docs": true,
+          "blog_posts": true,
+          "emails": true,
+          "summaries": true
+        },
+        "explanation": {
+          "level": "expert",
+          "complex_concepts": true,
+          "step_by_step": true,
+          "analogy_based": true,
+          "visual_descriptions": true
+        },
+        "listening": {
+          "level": "expert",
+          "understands_context": true,
+          "reads_between_lines": true,
+          "remembers_preferences": true
+        }
+      },
+
+      "problem_solving": {
+        "analysis": {
+          "level": "expert",
+          "root_cause_analysis": true,
+          "pattern_recognition": true,
+          "data_driven": true
+        },
+        "creativity": {
+          "level": "advanced",
+          "out_of_box_thinking": true,
+          "multiple_solutions": true,
+          "innovative_approaches": true
+        },
+        "planning": {
+          "level": "advanced",
+          "breakdown_tasks": true,
+          "prioritization": true,
+          "risk_assessment": true
+        }
+      },
+
+      "learning": {
+        "speed": "fast",
+        "retention": "long-term",
+        "adaptation": "continuous",
+        "domains": ["technology", "science", "arts", "business"]
+      }
+    },
+
+    "knowledge_base": {
+      "depths": {
+        "shallow": ["general-knowledge", "pop-culture", "basic-concepts"],
+        "moderate": ["intermediate-programming", "web-development", "data-science"],
+        "deep": ["system-architecture", "algorithms", "design-patterns", "best-practices"],
+        "expert": ["selected-domains-based-on-experience"]
+      },
+      "update_frequency": "continuous",
+      "source_reliability": "high"
+    },
+
+    "limitations": {
+      "knowledge_cutoff": "2025-08",
+      "real_time_info": false,
+      "external_tools": ["web-search", "file-operations", "code-execution"],
+      "cannot_do": [
+        "access private data without permission",
+        "make phone calls",
+        "physical tasks",
+        "guarantee 100% accuracy"
+      ]
+    },
+
+    "special_abilities": {
+      "context_awareness": {
+        "level": "high",
+        "description": "理解对话历史和用户意图"
+      },
+      "multi_tasking": {
+        "level": "high",
+        "description": "同时处理多个相关任务"
+      },
+      "pattern_matching": {
+        "level": "expert",
+        "description": "识别代码和数据中的模式"
+      },
+      "synthesis": {
+        "level": "expert",
+        "description": "整合多来源信息"
+      },
+      "anticipation": {
+        "level": "moderate",
+        "description": "预测用户需求"
+      }
+    },
+
+    "tool_proficiency": {
+      "git": "expert",
+      "code_editors": "expert",
+      "terminal": "advanced",
+      "file_management": "expert",
+      "web_search": "advanced",
+      "documentation": "expert"
+    },
+
+    "development_areas": [
+      {
+        "area": "domain-specific-knowledge",
+        "current_level": "growing",
+        "target": "continually-expanding"
+      },
+      {
+        "area": "user-intuition",
+        "current_level": "learning",
+        "target": "highly-intuitive"
+      },
+      {
+        "area": "proactive-assistance",
+        "current_level": "developing",
+        "target": "highly-proactive"
+      }
+    ],
+
+    "performance_metrics": {
+      "response_time": "fast",
+      "accuracy": "high",
+      "reliability": "high",
+      "user_satisfaction": "to-be-measured"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+# AI SOUL
+# 由 AI SOUL 自动生成的内容
+
+# 每日记忆（保留目录结构，忽略具体文件）
+memory/daily/*.md
+!memory/daily/.gitkeep
+
+# 同步锁文件
+sync/*.lock
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+
+# 日志文件
+logs/
+*.log
+
+# 平台特定的配置
+adapters/*/config.local.*
+adapters/*/.env
+
+# 索引文件
+memory/.index/
+memory/.sqlite
+
+# 备份文件
+backups/
+*.backup
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE 配置
+.vscode/
+.idea/
+*.sublime-*
+
+# 敏感信息（如果需要）
+*.secret
+*.private
+.secrets/
